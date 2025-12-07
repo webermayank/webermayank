@@ -1,6 +1,6 @@
 # 💫 About Me:
 I am Mayank Kumar Verma, a full stack web developer specialise in MERN stack and generative ai applications.<br>Attendent of IIIT BHOPAL<br>
-<br>🔭 I’m currently working on ELECTRON Framework project<br><br>🤔 I’m looking for help in learning GEN AI Development<br>⚡ Fun fact: I am also a charcoal artist you can reach out to me for a Portrait on my instagram
+<br>🤔 I’m looking for help in learning GEN AI Development<br>⚡ Fun fact: I am also a charcoal artist you can reach out to me for a Portrait on my instagram
 
 
 ## 🌐 Socials:
